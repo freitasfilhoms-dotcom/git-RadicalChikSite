@@ -15,7 +15,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Store","name":"Radical Chik Cosméticos","image":"assets/marca/logo.png",
- "telephone":"+55-67-98110-1515","address":{"@type":"PostalAddress","streetAddress":"Rua Amin José, 564 - Centro","addressLocality":"Cassilândia","addressRegion":"MS","addressCountry":"BR"},"openingHours":"Mo-Sa 08:00-18:00"}
+ "telephone":"+55-67-98110-1515","address":{"@type":"PostalAddress","streetAddress":"Rua Amin José, 564 - Centro","addressLocality":"Cassilândia","addressRegion":"MS","addressCountry":"BR"},"openingHours":["Mo-Fr 07:00-17:00","Sa 07:00-12:00"]}
 </script>
 <style>
 :root{
@@ -463,7 +463,7 @@ h3{font-size:1.25rem;line-height:1.25}
         <h2 id="tLoja">Venha conhecer a loja</h2>
         <ul class="info">
           <li><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Rua Amin José, 564 — Centro<br>Cassilândia, MS</span></li>
-          <li><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span data-cfg="horario">Segunda a sábado, das 8h às 18h</span></li>
+          <li><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span data-cfg="horario">Segunda a sexta, das 8h às 18h; sábado, das 8h às 13h (horário de Brasília)</span></li>
           <li><svg viewBox="0 0 24 24"><path d="M4 20l1.3-3.9A8 8 0 1112 20a8 8 0 01-3.9-1z"/></svg><span>WhatsApp (67) 98110-1515</span></li>
           <li><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8"/></svg><span>Instagram <a href="#" data-insta>@radicalchikcosmeticos</a></span></li>
         </ul>
@@ -519,7 +519,7 @@ h3{font-size:1.25rem;line-height:1.25}
     </div>
     <div>
       <h3>Loja</h3>
-      <ul><li>Rua Amin José, 564 — Centro<br>Cassilândia, MS</li><li>WhatsApp (67) 98110-1515</li><li data-cfg="horario">Segunda a sábado, das 8h às 18h</li></ul>
+      <ul><li>Rua Amin José, 564 — Centro<br>Cassilândia, MS</li><li>WhatsApp (67) 98110-1515</li><li data-cfg="horario">Segunda a sexta, das 8h às 18h; sábado, das 8h às 13h (horário de Brasília)</li></ul>
     </div>
     <div>
       <h3>Atendimento</h3>
@@ -550,7 +550,7 @@ h3{font-size:1.25rem;line-height:1.25}
 <div class="modal" id="mProduto" role="dialog" aria-modal="true" aria-label="Produto"></div>
 <div class="modal p" id="mInfo" role="dialog" aria-modal="true" aria-label="Informação"></div>
 <div class="aviso" id="aviso" role="status"></div>
-<aside class="revisao" id="revisao"><b>Modelo para avaliação.</b> Confirme WhatsApp, benefícios do clube e políticas antes de publicar. <button type="button" id="ocultarRevisao">Ocultar</button></aside>
+<aside class="revisao" id="revisao"><b>Modelo para avaliação.</b> Confirme benefícios do clube e políticas antes de publicar. <button type="button" id="ocultarRevisao">Ocultar</button></aside>
 
 <script src="catalogo_radical.js"></script>
 <script>
@@ -559,9 +559,9 @@ h3{font-size:1.25rem;line-height:1.25}
 
 /* ================= CONFIGURAÇÃO DA LOJA (edite aqui) ================= */
 var CONFIG = {
-  whatsapp: '5567981101515',            /* [VERIFICAR] número oficial */
-  instagram: 'radicalchikcosmeticos',   /* [VERIFICAR] perfil oficial */
-  horario: 'Segunda a sábado, das 8h às 18h',
+  whatsapp: '5567981101515',            /* confirmado pelo proprietário em 19/12/2026 */
+  instagram: 'radical_cosmeticos',     /* confirmado pelo proprietário em 19/12/2026 */
+  horario: 'Segunda a sexta, das 8h às 18h; sábado, das 8h às 13h (horário de Brasília)',
   /* Benefício de aniversário do clube. [SUGESTÃO] do plano estratégico (brinde, sem desconto).
      Se a loja não for oferecer, troque mostrarAniversario para false. */
   mostrarAniversario: true,

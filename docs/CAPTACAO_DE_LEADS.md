@@ -15,8 +15,8 @@ Todos abrem o WhatsApp da loja com a mensagem pronta. O contato só chega quando
 ```js
 var CONFIG = {
   whatsapp: '5567981101515',
-  instagram: 'radicalchikcosmeticos',
-  horario: 'Segunda a sábado, das 8h às 18h',
+  instagram: 'radical_cosmeticos',
+  horario: 'Segunda a sexta, das 8h às 18h; sábado, das 8h às 13h (horário de Brasília)',
   mostrarAniversario: true,
   aniversarioTitulo: 'Mimo no mês do aniversário',
   aniversarioTexto: 'Comprou no mês do seu aniversário, ganha um mimo da loja.',
