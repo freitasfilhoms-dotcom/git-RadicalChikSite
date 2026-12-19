@@ -1,0 +1,18 @@
+# temporários
+__pycache__/
+*.pyc
+_teste*.html
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# produtos: arquivos de entrada do sistema (podem ter saldo/dados internos) e backups ficam só no computador
+produtos/atualizacoes/*
+!produtos/atualizacoes/.gitkeep
+produtos/historico/backup/
+
+# análise interna (cita números de venda da loja)
+docs/ANALISE_SITE_LEADS.md
+
+# minuta jurídica em revisão (rascunho interno)
+docs/MINUTA_PRIVACIDADE_E_TROCAS.md
